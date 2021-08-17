@@ -38,4 +38,4 @@
 * Артефакт сборки со второго шага
 * Файл VERSION из репозитория
 Результат:
-* Публикация контейнера на dockerhub (доступен как login/speedtest-service:version, например, skoltech@speedtest-service: 0.0.1)
+* Публикация контейнера на dockerhub (доступен как $login/speedtest-service:$version, например, skoltech@speedtest-service: 0.0.1)
